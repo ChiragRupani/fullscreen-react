@@ -20,7 +20,7 @@ steps:
       targetType: "inline"
       script: |
         npm install --progress=false --loglevel=error --no-fund
-        npm run build:prod
+        npm run build
     displayName: "npm install and build"
 
   - task: CopyFiles@2

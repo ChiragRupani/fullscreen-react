@@ -13,16 +13,14 @@ import peerDepsExternal from "rollup-plugin-peer-deps-external";
 
 // const packageJson = require("./package.json");
 
-const packageJson = JSON.parse(
-  readFileSync(new URL("./package.json", import.meta.url))
-);
+const packageJson = JSON.parse(readFileSync(new URL("./package.json", import.meta.url)));
 
 // const packageJson = {
 //   main: "build/index.js",
 //   module: "build/index.esm.js",
 // };
 
-const env = process.env.NODE_ENV;
+const env = process.env.NODE_ENV.trim();
 
 export default defineConfig({
   input: "src/index.ts",
